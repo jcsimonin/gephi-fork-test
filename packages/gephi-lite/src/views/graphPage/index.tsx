@@ -162,8 +162,8 @@ export const GraphPage: FC = () => {
         {/* Menu panel on left*/}
         <div className={cx("panel panel-left panel-main", (!expanded || !!selectedTool) && "panel-collapsed")}>
           <div className="panel-body">
-            <GraphSummary />
-            <GraphSearchSelection />
+            {/*<GraphSummary />
+            <GraphSearchSelection />*/}
             <SideMenu
               menu={MENU}
               selected={selectedTool?.id}
